@@ -1,0 +1,15 @@
+{
+  "name": "classicframework/auth",
+  "description": "Classic Framework Auth library",
+  "type": "library",
+  "license": "Unlicense",
+  "homepage": "https://github.com/classicframework/auth",
+  "require": {
+    "php": ">=5.3"
+  },
+  "autoload": {
+    "psr-4": {
+      "classicframework\\auth\\": "src/"
+    }
+  }
+}
